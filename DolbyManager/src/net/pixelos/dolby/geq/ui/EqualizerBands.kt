@@ -96,7 +96,7 @@ private fun BandSlider(
                     stateDescription = dbDescription
                 },
             // Higher gains at the top.
-            reverseDirection = true,
+            topToBottom = false,
             interactionSource = interactionSource,
             thumb = {
                 SliderDefaults.Thumb(
